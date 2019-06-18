@@ -1,3 +1,5 @@
 Welcome to the test-soa wiki!
 
-[SOA](https://github.com/sumrid/soa2019_group7/blob/master/README.md)
+## Command line
+`kubectl run [deployment name] --image=[image/xxxx] --port=0000
+`kubectl proxy` connection between our host and the Kubernetes cluster.
